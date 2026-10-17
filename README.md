@@ -12,8 +12,9 @@ A first-person 3D raycaster game with wall collision, distance fog shading, mous
 - Includes `3D Horror Game.sb3` and `3D Horror Game (Fixed WASD).sb3`.
 
 ### 2. [dylan-side-scroller-hopper](./dylan-side-scroller-hopper/)
-A side-scrolling hopper/platformer game project.
-- See **[dylan-side-scroller-hopper/README.md](./dylan-side-scroller-hopper/README.md)**.
+A side-scrolling endless backyard grasshopper game with procedurally generated obstacles (vines, birdhouses, garden hoses, sunflowers), bonus dewdrops, and repeated-click hopping physics.
+- See **[dylan-side-scroller-hopper/README.md](./dylan-side-scroller-hopper/README.md)** for full details and controls.
+- Includes `Backyard Grasshopper Hopper.sb3`.
 
 ---
 
