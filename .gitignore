@@ -1,0 +1,17 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*~
+
+# Python / helper script caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE folders
+.vscode/
+.idea/
