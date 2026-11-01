@@ -16,6 +16,11 @@ A side-scrolling endless backyard grasshopper game with procedurally generated o
 - See **[dylan-side-scroller-hopper/README.md](./dylan-side-scroller-hopper/README.md)** for full details and controls.
 - Includes `Backyard Grasshopper Hopper.sb3`.
 
+### 3. [Deansville City All Versions](./Deansville%20City%20All%20Versions/)
+An interactive city exploration game featuring the City Skyline (`City Skyline`, `City Skyline2`, `City Skyline3`), Deansville Elementary School, the Intro scene, Deansville Park, and the Deansville Memorial Statue with left/right directional navigation.
+- See **[Deansville City All Versions/README.md](./Deansville%20City%20All%20Versions/README.md)** for full details.
+- Includes `Deansville City! V2.0.sb3`, `Deansville City! V3.0.sb3`, and `Deansville City! V4.0.sb3`.
+
 ---
 
 ## 🚀 How to Play Any Game
